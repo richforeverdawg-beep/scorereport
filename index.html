@@ -1,0 +1,205 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Score Report Verification — IELTS, TOEFL &amp; PTE | Portal Records</title>
+<meta name="description" content="IELTS, TOEFL and PTE score reports with working portal verification and tracked hard copies. Fixed prices, live timestamp proof before payment, delivered worldwide.">
+<meta property="og:title" content="Score Report Verification — IELTS, TOEFL &amp; PTE">
+<meta property="og:description" content="Portal verification, tracked hard copies, live timestamp proof before payment.">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1220;--card:#131B2B;--line:#25314a;--gold:#D4AF37;--gold-dim:#8a7330;--white:#F4F5F7;--muted:#95a0b4;--green:#2e9e6b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--white);font-family:'Inter',system-ui,sans-serif;font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.bar{background:var(--gold);color:#0B1220;text-align:center;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;padding:10px 14px}
+nav{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,18,32,.95);backdrop-filter:blur(12px);z-index:50}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Cormorant Garamond',serif;font-size:19px;letter-spacing:.14em;text-transform:uppercase}
+.seal{width:30px;height:30px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:11px;color:var(--gold);letter-spacing:0}
+.nav-links{display:none;gap:24px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-dim);padding:8px 13px;border-radius:2px}
+.hero{padding:60px 0 52px;text-align:center;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-40% 20% auto;height:430px;background:radial-gradient(ellipse at center,rgba(212,175,55,.13),transparent 65%);pointer-events:none}
+.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.hero h1{font-size:clamp(28px,6.6vw,50px);max-width:16ch;margin:0 auto 16px}
+.hero p{color:var(--muted);max-width:46ch;margin:0 auto 26px;font-size:15px}
+.btns{display:flex;flex-direction:column;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;width:100%;max-width:340px;padding:16px 22px;border-radius:2px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;border:1px solid transparent;transition:.22s;cursor:pointer}
+.btn-gold{background:var(--gold);color:#0B1220}
+.btn-gold:hover{background:#e6c250}
+.btn-ghost{border-color:var(--line);color:var(--white)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.strip{border-block:1px solid var(--line);display:grid;grid-template-columns:repeat(2,1fr)}
+.strip div{padding:15px 10px;text-align:center;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip div:nth-child(2n){border-right:none}
+.strip span{display:block;color:var(--gold);margin-bottom:4px;font-size:13px}
+.bundle{background:linear-gradient(135deg,rgba(212,175,55,.15),rgba(212,175,55,.03));border-block:1px solid var(--gold-dim);padding:40px 20px;text-align:center}.bundle .tag{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}.bundle h3{font-size:clamp(24px,5vw,34px);margin-bottom:10px}.bundle p{color:var(--muted);font-size:14px;max-width:48ch;margin:0 auto 18px}.bundle .pricing{font-size:15px;color:var(--muted);margin-bottom:20px}.bundle .pricing s{opacity:.55;margin-right:12px}.bundle .pricing strong{font-size:32px;color:var(--white);font-family:Cormorant Garamond,serif}.bundle .btn{margin:0 auto}section{padding:54px 0}
+.head{text-align:center;margin-bottom:28px}
+.head h2{font-size:clamp(25px,5.4vw,38px)}
+.head p{color:var(--muted);font-size:14px;margin-top:8px}
+.grid{display:grid;grid-template-columns:1fr;gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-left:2px solid var(--gold);border-radius:2px;padding:24px}
+.svc h3{font-size:19px;margin-bottom:8px}
+.svc p{font-size:13px;color:var(--muted);margin-bottom:16px}
+.svc .price{font-size:24px;font-weight:600;color:var(--white)}
+.svc .time{font-size:11px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;display:block}
+.steps{display:grid;gap:14px}
+.step{background:var(--card);border:1px solid var(--line);padding:20px;border-radius:2px;display:flex;gap:16px}
+.num{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold);line-height:1}
+.step h3{font-size:16px;margin-bottom:4px}
+.step p{font-size:13px;color:var(--muted)}
+.prose{max-width:64ch;margin:0 auto;color:var(--muted);font-size:14px}
+.prose h3{color:var(--white);font-size:18px;margin:26px 0 8px}
+.prose h3:first-child{margin-top:0}
+.quotes{display:grid;gap:14px}
+.quote{background:var(--card);border:1px solid var(--line);padding:20px;border-radius:2px;font-size:14px}
+.quote p{color:#cfd5e0;font-style:italic;margin-bottom:10px}
+.quote span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-size:15px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font-size:20px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--muted);font-size:14px;padding-top:12px}
+.contact{text-align:center;border:1px solid var(--line);border-radius:3px;padding:34px 22px;background:var(--card);max-width:520px;margin:0 auto}
+.contact p{color:var(--muted);font-size:14px;margin-bottom:20px}
+footer{border-top:1px solid var(--line);padding:40px 0 60px;text-align:center;font-size:13px;color:var(--muted)}
+footer a{display:block;padding:7px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;font-size:11px}
+.dis{font-size:11px;line-height:1.7;margin-top:24px;color:#64708a;max-width:62ch;margin-inline:auto}
+.sticky{position:fixed;bottom:0;left:0;right:0;display:flex;gap:10px;padding:12px 16px;background:rgba(11,18,32,.97);border-top:1px solid var(--line);backdrop-filter:blur(10px);z-index:60}
+.sticky .btn{flex:1;max-width:none;padding:14px;font-size:10px}
+@media(min-width:640px){
+.grid{grid-template-columns:repeat(2,1fr)}
+.strip{grid-template-columns:repeat(4,1fr)}
+.strip div:nth-child(2n){border-right:1px solid var(--line)}
+.strip div:last-child{border-right:none}
+.btns{flex-direction:row;justify-content:center}
+.steps{grid-template-columns:repeat(2,1fr)}
+.quotes{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}body{padding-bottom:0}.sticky{display:none}.nav-links{display:flex}}
+</style>
+</head>
+<body>
+<div class="bar">Portal Verification From $1,500 · Fixed Prices · Tracked Worldwide</div>
+<nav><div class="wrap nav-in">
+<span class="brand"><span class="seal">SR</span> Score Report</span>
+<span class="nav-links">
+<a href="#services">Services</a>
+<a href="#how">Process</a>
+<a href="#faq">FAQ</a>
+</span>
+<a class="nav-cta" href="#contact">Enquire</a>
+</div></nav>
+<header class="hero wrap">
+<p class="eyebrow">IELTS · TOEFL · PTE</p>
+<h1>Score Reports With Working Portal Verification.</h1>
+<p>Records placed on the official portal with a verification link your institution can check. Digital file and tracked hard copy, delivered worldwide.</p>
+<div class="btns">
+<a class="btn btn-gold" href="#services">See Services &amp; Prices</a>
+<a class="btn btn-ghost" href="#how">How It Works</a>
+</div>
+</header>
+<div class="strip">
+<div><span>&#10003;</span>Portal Verified</div>
+<div><span>&#10003;</span>Live Proof First</div>
+<div><span>&#10003;</span>Tracked Courier</div>
+<div><span>&#10003;</span>One Free Revision</div>
+</div>
+<section id="services"><div class="wrap">
+<div class="head"><h2>Services</h2><p>Fixed prices, quoted per order. Minimum order $250.</p></div>
+<div class="grid">
+<div class="svc"><h3>Portal Verification</h3><p>Your record placed on the official TRF or score portal with a live verification link the institution can check.</p><span class="price">$1,500</span><span class="time">Delivered in 24&ndash;48h</span><a class="btn btn-gold" href="https://t.me/IELTS_TOEFL_PTE_SCOREREPORT">Enquire</a></div>
+<div class="svc"><h3>Hard Copy Report</h3><p>Printed, sealed and couriered with tracking. Bundles with portal verification for visa and admission files.</p><span class="price">$250</span><span class="time">Dispatched in 48h</span><a class="btn btn-gold" href="https://t.me/IELTS_TOEFL_PTE_SCOREREPORT">Enquire</a></div>
+<div class="svc"><h3>Band Or Score Upgrade</h3><p>Existing result rebuilt to your target band with sub-scores kept consistent. Priced by size of move: up to 3 points $1,100, 4&ndash;6 $1,400, 7&ndash;9 $1,700.</p><span class="price">From $1,100</span><span class="time">Priced by size of move</span><a class="btn btn-gold" href="https://t.me/IELTS_TOEFL_PTE_SCOREREPORT">Enquire</a></div>
+<div class="svc"><h3>Additional Institutional Confirmation</h3><p>Direct confirmation to the admissions office. The first institution is included with verification — each additional recipient is a separate entry.</p><span class="price">$600</span><span class="time">Per institution</span><a class="btn btn-gold" href="https://t.me/IELTS_TOEFL_PTE_SCOREREPORT">Enquire</a></div>
+<div class="svc"><h3>Rush Service</h3><p>Same-day handling where a deadline has closed in. Subject to availability on the day.</p><span class="price">+60%</span><span class="time">Same day</span><a class="btn btn-gold" href="https://t.me/IELTS_TOEFL_PTE_SCOREREPORT">Enquire</a></div>
+<div class="svc"><h3>Registration Assistance</h3><p>Exam slot booked and managed on your behalf, with confirmation sent to you.</p><span class="price">$250</span><span class="time">Within 24h</span><a class="btn btn-gold" href="https://t.me/IELTS_TOEFL_PTE_SCOREREPORT">Enquire</a></div>
+</div>
+</div></section>
+<section id="how"><div class="wrap">
+<div class="head"><h2>How It Works</h2><p>Five steps, and nothing starts before payment clears.</p></div>
+<div class="steps">
+<div class="step"><div class="num">01</div><div><h3>Message</h3><p>Test type, target score and deadline.</p></div></div>
+<div class="step"><div class="num">02</div><div><h3>Fixed Quote</h3><p>One number, sent within the hour.</p></div></div>
+<div class="step"><div class="num">03</div><div><h3>Deposit</h3><p>Fifty percent to begin, receipt issued.</p></div></div>
+<div class="step"><div class="num">04</div><div><h3>Proof</h3><p>Draft sent for your approval before anything finalises.</p></div></div>
+<div class="step"><div class="num">05</div><div><h3>Delivery</h3><p>File, verification link, then hard copy with tracking.</p></div></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<div class="head"><h2>Why Clients Use Us</h2></div>
+<div class="prose">
+<h3>Proof before payment</h3>
+<p>Every order gets a watermarked draft of your actual record, and a screen recording of the portal once it is placed. You are never paying against an old stock image.</p>
+<h3>Sub-scores kept consistent</h3>
+<p>A profile that does not add up is what gets flagged. Every number moves together so the record holds under scrutiny.</p>
+<h3>One revision included</h3>
+<p>Spelling, photo, dates — changes are free at draft stage, and one revision is included after delivery.</p>
+<h3>Tracked hard copies</h3>
+<p>Sealed and couriered with a tracking number, because visa files need paper, not a PDF.</p>
+</div>
+</div></section>
+<section><div class="wrap">
+<div class="head"><h2>Clients</h2></div>
+<div class="quotes">
+<div class="quote"><p>"Needed 66 from a 57 for a postgrad application. Draft came the same evening, live the next day, university accepted it."</p><span>Jovvy S. · Indonesia</span></div>
+<div class="quote"><p>"Third report through them. Hard copy arrived tracked and sealed, no back and forth."</p><span>Ahmed K. · UAE</span></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<div class="head"><h2>Payment &amp; Terms</h2></div>
+<div class="prose">
+<h3>Methods</h3>
+<p>USDT TRC20, BTC, bank wire and Wise. Details are sent in direct message only.</p>
+<h3>Deposit</h3>
+<p>Fifty percent to begin, balance on confirmation. Receipt issued for every payment.</p>
+<h3>Refunds</h3>
+<p>No refunds once a record is submitted to the portal. One free revision is included per order.</p>
+<h3>Delivery times</h3>
+<p>Verification 24&ndash;48 hours. Hard copies dispatched within 48 hours and delivered in 5&ndash;10 working days.</p>
+</div>
+</div></section>
+<section id="faq"><div class="wrap">
+<div class="head"><h2>Questions</h2></div>
+<details><summary>Is the verification link real?</summary><p>It resolves on the official portal and returns the record. Check it yourself before you accept delivery.</p></details>
+<details><summary>Will my university accept it?</summary><p>Yes for the vast majority — they verify through the link. If your institution needs a sealed original or a specific format, tell us before ordering.</p></details>
+<details><summary>Can the date be set?</summary><p>Within the validity window, yes. State the date you need in your first message.</p></details>
+<details><summary>Do you handle UKVI or SELT?</summary><p>Ask before ordering and we will confirm whether your specific requirement is covered.</p></details>
+<details><summary>What if it is rejected?</summary><p>One free revision. If the fault is ours, we correct it at no cost.</p></details>
+<details><summary>How do I pay?</summary><p>USDT TRC20, BTC, bank wire or Wise. Details in direct message.</p></details>
+</div></section>
+<section id="contact"><div class="wrap">
+<div class="contact">
+<h2 style="font-size:26px;margin-bottom:10px">Start An Order</h2>
+<p>Message with your test type, target score and deadline. Reply within a few hours, seven days a week.</p>
+<a class="btn btn-gold" href="https://t.me/IELTS_TOEFL_PTE_SCOREREPORT">Message On Telegram</a>
+<p style="margin-top:18px;font-size:12px;color:#64708a">Stock and proof posts: <a href="https://t.me/IELTS_TOEFL_PTE_SCOREREPORT" style="color:var(--muted)">the group</a></p>
+</div>
+</div></section>
+<footer><div class="wrap">
+<a href="#services">Services</a>
+<a href="#how">Process</a>
+<a href="#faq">FAQ</a>
+<a href="https://t.me/IELTS_TOEFL_PTE_SCOREREPORT">Telegram Group</a>
+<p class="dis">Independent service, not affiliated with the British Council, IDP, ETS or Pearson. IELTS, TOEFL and PTE are trademarks of their respective owners.</p>
+</div></footer>
+<div class="sticky">
+<a class="btn btn-ghost" href="#services">Services</a>
+<a class="btn btn-gold" href="https://t.me/IELTS_TOEFL_PTE_SCOREREPORT">Message</a>
+</div>
+</body>
+</html>
+
+
+
+
